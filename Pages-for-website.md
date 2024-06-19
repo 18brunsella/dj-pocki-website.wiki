@@ -2,6 +2,7 @@
 1. Home
 - Put the most current mix or song on the website
 - Card components on the different mixes (youtube, soundcloud, mixcloud links)
+- instagram posts (top 10 songs of the month)
 
 2. Music / Mix tab
 - Reuse the card components on the different mixes
